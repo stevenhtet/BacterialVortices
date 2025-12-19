@@ -1,4 +1,5 @@
-Modelling code for "Rotation reversal of chiral bacterial vortices"
+Modelling code for "Rotation reversal of chiral bacterial vortices" 
+Pyae Hein Htet & Eric Lauga, 2025
 
 
 'simulation_full.m'		: simulates the motion of top swimmers subject to full bottom swimmer flows
